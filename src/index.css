@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gcp-blue: #4285F4;
+  --color-gcp-red: #EA4335;
+  --color-gcp-yellow: #FBBC05;
+  --color-gcp-green: #34A853;
+  --color-gcp-dark: #202124;
+  --color-gcp-light: #F8F9FA;
+
+  --animate-fade-in: fadeIn 0.5s ease-out forwards;
+  --animate-fade-in-up: fadeInUp 0.7s ease-out forwards;
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+body {
+  @apply bg-gray-50 text-gray-900;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
